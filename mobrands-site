@@ -1,0 +1,450 @@
+export default function MobrandsAutomobilesStorefront() {
+  const store = {
+    name: "mobrandsautomobiles",
+    whatsappNumber: "212682950770",
+    phoneDisplay: "0682950770",
+    tagline: "أكسسوارات السيارات بطريقة احترافية وسهلة مع توصيل مجاني والدفع عند الاستلام",
+    description:
+      "متجر متخصص في أكسسوار السيارات: منتجات داخلية، خارجية، تنظيف، روائح، ومنتجات الأكثر مبيعاً. الواجهة مصممة باش تكون سهلة على الزبون، مع توصيل مجاني، الدفع عند الاستلام، وطلب مباشر عبر الواتساب.",
+    socialLinks: [
+      { name: "Facebook", url: "https://www.facebook.com/daaylileve?mibextid=wwXIfr&mibextid=wwXIfr" },
+      { name: "Instagram", url: "https://www.instagram.com/accessoiresautomobiles33?igsh=YjZpN2swbDI5aHJu&utm_source=qr" },
+      { name: "TikTok", url: "https://www.tiktok.com/@belmaalememohamed?_r=1&_d=f20dbckl5b0hj1&sec_uid=MS4wLjABAAAApTXpH2Hkw4ed_rfP4mUcCD_LnXXNIz-ujvKNg3xC3wT5afGIvIHBaF5DWwbL09ox&share_author_id=7068363291563508738&sharer_language=fr&source=h5_m&u_code=e0ca3ag82d1e4f&item_author_type=1&utm_source=copy&tt_from=copy&enable_checksum=1&utm_medium=ios&share_link_id=317AC648-ADD5-4FCF-ADEB-F86BD36096B4&user_id=7068363291563508738&sec_user_id=MS4wLjABAAAApTXpH2Hkw4ed_rfP4mUcCD_LnXXNIz-ujv-KNg3xC3wT5afGIvIHBaF5DWwbL09ox&social_share_type=4&ug_btm=b8727,b0&utm_campaign=client_share&share_app_id=1233" },
+    ],
+  };
+
+  const heroSlides = [
+    {
+      title: "أفضل أكسسوار السيارات",
+      subtitle: "المنتجات الأكثر طلباً بجودة عالية وثمن مناسب",
+      image:
+        "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=80",
+      cta: "شوف المنتجات",
+    },
+    {
+      title: "أناقة وعناية لسيارتك",
+      subtitle: "منتجات التنظيف، الروائح، والإكسسوارات اللي كتعطي فرق واضح",
+      image:
+        "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1400&q=80",
+      cta: "الأكثر مبيعاً",
+    },
+    {
+      title: "طلب سريع عبر الواتساب",
+      subtitle: "عمّر غير الإسم والعنوان ورقم الهاتف، والطلبية كتوصلك بسهولة",
+      image:
+        "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=1400&q=80",
+      cta: "اطلب الآن",
+    }
+  ];
+
+  const categories = [
+    {
+      id: "interior",
+      title: "منتجات داخل السيارة",
+      description: "كل ما يحتاجه داخل السيارة من تنظيم، راحة، وحماية.",
+    },
+    {
+      id: "exterior",
+      title: "منتجات خارج السيارة",
+      description: "إكسسوارات تعطي مظهر أفضل وحماية أكثر للهيكل الخارجي.",
+    },
+    {
+      id: "bestsellers",
+      title: "الأكثر مبيعاً",
+      description: "المنتجات اللي عليها الطلب الكبير من الزبناء.",
+    },
+    {
+      id: "cleaning",
+      title: "منتجات التنظيف",
+      description: "حلول التنظيف والعناية باش تبقى السيارة ديما نقيّة.",
+    },
+    {
+      id: "fragrances",
+      title: "روائح السيارات",
+      description: "روائح مميزة تعطي إحساس بالنظافة والفخامة داخل السيارة.",
+    },
+  ];
+
+  const products = [
+    {
+      id: 1,
+      name: "طقم أغطية كراسي السيارة - 4 ألوان",
+      price: 479,
+      oldPrice: 520,
+      category: "bestsellers",
+      image: "https://i.imgur.com/8Km9tLL.jpg",
+      description:
+        "عرض خاص! طقم أغطية كراسي السيارة كان بثمن 520 درهم ودابا بـ 479 درهم فقط. تصميم أنيق كيعطي فخامة لداخل السيارة وكيحافظ على الكراسي من الاستعمال اليومي.",
+      features: ["4 ألوان متوفرة", "تصميم فاخر", "سهل التركيب"],
+    },
+    {
+      id: 2,
+      name: "كاميرا سيارة 3 في 1 (أمامية + داخلية + خلفية)",
+      price: 289,
+      oldPrice: 350,
+      category: "bestsellers",
+      image: "https://i.imgur.com/2nCt3Sbl.jpg",
+      description:
+        "كاميرا بثلاث عدسات كتخليك تراقب الطريق والسيارة كاملة بجودة HD.",
+      features: ["3 كاميرات", "HD", "تسجيل مستمر"],
+    },
+    {
+      id: 3,
+      name: "LED أضواء داخل السيارة RGB بالموسيقى",
+      price: 129,
+      oldPrice: 180,
+      category: "interior",
+      image: "https://i.imgur.com/5QFQZ6M.jpg",
+      description:
+        "عرض خاص! كان بـ 180 درهم ودابا بـ 129 درهم فقط. أضواء LED كتتغير مع الموسيقى وكتعطي جو خرافي داخل السيارة.",
+      features: ["تتغير مع الموسيقى", "ألوان RGB", "ريموت", "تركيب سهل"],
+    }
+  ];
+
+  const sectionTitles = {
+    interior: "منتجات داخل السيارة",
+    exterior: "منتجات خارج السيارة",
+    bestsellers: "الأكثر مبيعاً",
+    cleaning: "منتجات التنظيف",
+    fragrances: "روائح السيارات",
+  };
+
+  const buildWhatsappOrderLink = (productName = "") => {
+    const message = `السلام عليكم، بغيت نطلب هاد المنتج: ${productName}`;
+    return `https://wa.me/${store.whatsappNumber}?text=${encodeURIComponent(message)}`;
+  };
+
+  return (
+    <div dir="rtl" className="min-h-screen bg-slate-50 text-slate-900">
+      <style>{`
+        html { scroll-behavior: smooth; }
+      `}</style>
+
+      <header className="sticky top-0 z-40 border-b border-slate-200 bg-white/90 backdrop-blur">
+        <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 lg:px-8">
+          <div>
+            <div className="flex items-center gap-3">
+              <img src="/mobrands-logo.png" alt="mobrandsautomobiles" className="h-10 w-auto" />
+              <h1 className="text-xl font-black tracking-tight text-slate-900 lg:text-2xl">
+                {store.name}
+              </h1>
+            </div>
+            <p className="text-sm text-slate-500">{store.tagline}</p>
+          </div>
+
+          <nav className="hidden items-center gap-6 text-sm font-medium lg:flex">
+            <a href="#home" className="transition hover:text-blue-600">الرئيسية</a>
+            <a href="#categories" className="transition hover:text-blue-600">التقسيمات</a>
+            <a href="#products" className="transition hover:text-blue-600">المنتجات</a>
+            <a href="#order" className="transition hover:text-blue-600">الطلب</a>
+            <a href="#footer" className="transition hover:text-blue-600">تواصل معنا</a>
+          </nav>
+
+          <a
+            href={`https://wa.me/${store.whatsappNumber}`}
+            target="_blank"
+            rel="noreferrer"
+            className="rounded-2xl bg-green-500 px-4 py-2 text-sm font-bold text-white shadow-lg shadow-green-200 transition hover:scale-[1.02]"
+          >
+            تواصل عبر واتساب
+          </a>
+        </div>
+      </header>
+
+      <main>
+        <section id="home" className="relative overflow-hidden">
+          <div className="mx-auto grid max-w-7xl gap-6 px-4 py-6 lg:grid-cols-3 lg:px-8 lg:py-8">
+            {heroSlides.map((slide, index) => (
+              <div
+                key={index}
+                className="group relative overflow-hidden rounded-[28px] bg-slate-900 shadow-2xl"
+              >
+                <img
+                  src={slide.image}
+                  alt={slide.title}
+                  className="h-[260px] w-full object-cover opacity-70 transition duration-500 group-hover:scale-105"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-900/50 to-transparent" />
+                <div className="absolute inset-x-0 bottom-0 p-6 text-white">
+                  <p className="mb-2 text-xs font-bold text-blue-200">MOBRANDS AUTOMOBILES</p>
+                  <h2 className="mb-2 text-2xl font-black leading-tight">{slide.title}</h2>
+                  <p className="mb-4 text-sm text-slate-200">{slide.subtitle}</p>
+                  <a
+                    href="#products"
+                    className="inline-flex rounded-2xl bg-white px-4 py-2 text-sm font-bold text-slate-900 transition hover:bg-blue-50"
+                  >
+                    {slide.cta}
+                  </a>
+                </div>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        <section className="mx-auto max-w-7xl px-4 py-6 lg:px-8 lg:py-10">
+          <div className="grid gap-4 rounded-[32px] bg-white p-6 shadow-sm ring-1 ring-slate-200 lg:grid-cols-3 lg:p-8">
+            <div>
+              <p className="mb-2 text-sm font-bold text-blue-600">متجر سهل وواضح</p>
+              <h3 className="text-2xl font-black lg:text-3xl">واجهة احترافية كتسهل على الزبون يشري بسرعة</h3>
+            </div>
+            <div className="lg:col-span-2">
+              <p className="text-slate-600 lg:text-lg">{store.description}</p>
+              <div className="mt-4 flex flex-wrap gap-3">
+                <span className="rounded-full bg-green-50 px-4 py-2 text-sm font-bold text-green-700">التوصيل مجاني</span>
+                <span className="rounded-full bg-blue-50 px-4 py-2 text-sm font-bold text-blue-700">الدفع عند الاستلام</span>
+                <span className="rounded-full bg-slate-100 px-4 py-2 text-sm font-bold text-slate-700">طلب مباشر عبر واتساب</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="categories" className="mx-auto max-w-7xl px-4 py-6 lg:px-8">
+          <div className="mb-6 flex items-end justify-between gap-4">
+            <div>
+              <p className="text-sm font-bold text-blue-600">التقسيمات</p>
+              <h3 className="text-2xl font-black lg:text-3xl">الأقسام الأساسية ديال المتجر</h3>
+            </div>
+          </div>
+
+          <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-5">
+            {categories.map((category) => (
+              <a
+                key={category.id}
+                href={`#section-${category.id}`}
+                className="rounded-[28px] bg-white p-5 shadow-sm ring-1 ring-slate-200 transition hover:-translate-y-1 hover:shadow-xl"
+              >
+                <div className="mb-4 inline-flex rounded-2xl bg-blue-50 px-3 py-2 text-sm font-bold text-blue-700">
+                  {category.title}
+                </div>
+                <p className="text-sm leading-6 text-slate-600">{category.description}</p>
+              </a>
+            ))}
+          </div>
+        </section>
+
+        <section id="products" className="mx-auto max-w-7xl px-4 py-8 lg:px-8">
+          <div className="mb-8">
+            <p className="text-sm font-bold text-blue-600">المنتجات</p>
+            <h3 className="text-2xl font-black lg:text-3xl">المنتجات المعروضة حالياً</h3>
+            <p className="mt-2 text-slate-600">
+              ملاحظة لك أنت: تقدر تبدل هاد اللائحة بسهولة بإضافة أو حذف أو تعديل أي منتج داخل جدول المنتجات الموجود في الكود.
+            </p>
+          </div>
+
+          {Object.keys(sectionTitles).map((categoryKey) => {
+            const sectionProducts = products.filter((p) => p.category === categoryKey);
+            if (!sectionProducts.length) return null;
+
+            return (
+              <div key={categoryKey} id={`section-${categoryKey}`} className="mb-12">
+                <div className="mb-5 flex items-center justify-between gap-3">
+                  <h4 className="text-xl font-black">{sectionTitles[categoryKey]}</h4>
+                  <a href="#home" className="text-sm font-bold text-blue-600">فوق ↑</a>
+                </div>
+
+                <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-3">
+                  {sectionProducts.map((product) => (
+                    <article
+                      key={product.id}
+                      className="overflow-hidden rounded-[28px] bg-white shadow-sm ring-1 ring-slate-200 transition hover:-translate-y-1 hover:shadow-xl"
+                    >
+                      <img
+                        src={product.image}
+                        alt={product.name}
+                        className="h-64 w-full object-cover"
+                      />
+                      <div className="p-5">
+                        <div className="mb-3 flex items-start justify-between gap-3">
+                          <h5 className="text-lg font-black">{product.name}</h5>
+                          <span className="rounded-2xl bg-slate-900 px-3 py-1 text-sm font-bold text-white">
+                            {product.oldPrice && (<span className="line-through text-slate-400 mr-2">{product.oldPrice} DH</span>)} {product.price} DH
+                          </span>
+                        </div>
+
+                        <p className="mb-4 text-sm leading-6 text-slate-600">{product.description}</p>
+
+                        <div className="mb-5 flex flex-wrap gap-2">
+                          {product.features.map((feature) => (
+                            <span
+                              key={feature}
+                              className="rounded-full bg-slate-100 px-3 py-1 text-xs font-medium text-slate-700"
+                            >
+                              {feature}
+                            </span>
+                          ))}
+                        </div>
+
+                        <div className="flex gap-3">
+                          <a
+                            href={buildWhatsappOrderLink(product.name)}
+                            target="_blank"
+                            rel="noreferrer"
+                            className="flex-1 rounded-2xl bg-green-500 px-4 py-3 text-center text-sm font-bold text-white transition hover:bg-green-600"
+                          >
+                            طلب عبر واتساب
+                          </a>
+                          <a
+                            href="#order"
+                            className="flex-1 rounded-2xl bg-blue-600 px-4 py-3 text-center text-sm font-bold text-white transition hover:bg-blue-700"
+                          >
+                            عبّي المعلومات
+                          </a>
+                        </div>
+                      </div>
+                    </article>
+                  ))}
+                </div>
+              </div>
+            );
+          })}
+        </section>
+
+        <section id="order" className="mx-auto max-w-7xl px-4 pb-16 lg:px-8">
+          <div className="grid gap-6 lg:grid-cols-2">
+            <div className="rounded-[32px] bg-slate-900 p-8 text-white shadow-2xl">
+              <p className="mb-2 text-sm font-bold text-blue-200">طريقة الطلب</p>
+              <h3 className="mb-4 text-2xl font-black lg:text-3xl">طلبية سريعة وبسيطة</h3>
+              <p className="mb-6 leading-7 text-slate-300">
+                الزبون كيعمر فقط 3 الخانات: الإسم، العنوان، ورقم الهاتف. ومن بعد يضغط على الزر، وكتفتح ليه رسالة واتساب فيها المعلومات باش يتواصل معاك مباشرة. التوصيل مجاني والدفع كيكون عند الاستلام.
+              </p>
+
+              <div className="space-y-4">
+                <div className="rounded-2xl bg-white/10 p-4">
+                  <p className="font-bold">1. اختيار المنتج</p>
+                  <p className="text-sm text-slate-300">الزبون يختار المنتج اللي بغا من الأقسام الموجودة.</p>
+                </div>
+                <div className="rounded-2xl bg-white/10 p-4">
+                  <p className="font-bold">2. تعمير المعلومات</p>
+                  <p className="text-sm text-slate-300">الإسم، العنوان، رقم الهاتف.</p>
+                </div>
+                <div className="rounded-2xl bg-white/10 p-4">
+                  <p className="font-bold">3. الإرسال لواتساب</p>
+                  <p className="text-sm text-slate-300">الطلبية كتوصل عندك مباشرة فواتساب.</p>
+                </div>
+              </div>
+            </div>
+
+            <div className="rounded-[32px] bg-white p-6 shadow-sm ring-1 ring-slate-200 lg:p-8">
+              <p className="mb-2 text-sm font-bold text-blue-600">استمارة الطلب</p>
+              <h3 className="mb-6 text-2xl font-black">مثال للشكل ديال الفورم</h3>
+
+              <form
+                onSubmit={(e) => {
+                  e.preventDefault();
+                  const formData = new FormData(e.currentTarget);
+                  const name = formData.get('name');
+                  const address = formData.get('address');
+                  const phone = formData.get('phone');
+                  const product = formData.get('product');
+                  const text = `السلام عليكم، عندي طلب جديد.%0Aالمنتج: ${product}%0Aالإسم: ${name}%0Aالعنوان: ${address}%0Aرقم الهاتف: ${phone}`;
+                  window.open(`https://wa.me/${store.whatsappNumber}?text=${text}`, '_blank');
+                }}
+                className="space-y-4"
+              >
+                <div>
+                  <label className="mb-2 block text-sm font-bold text-slate-700">المنتج</label>
+                  <select
+                    name="product"
+                    className="w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 outline-none ring-0 transition focus:border-blue-500"
+                    defaultValue={products[0]?.name}
+                  >
+                    {products.map((product) => (
+                      <option key={product.id} value={product.name}>
+                        {product.name} - {product.oldPrice && (<span className="line-through text-slate-400 mr-2">{product.oldPrice} DH</span>)} {product.price} DH
+                      </option>
+                    ))}
+                  </select>
+                </div>
+
+                <div>
+                  <label className="mb-2 block text-sm font-bold text-slate-700">الإسم الكامل</label>
+                  <input
+                    name="name"
+                    type="text"
+                    required
+                    placeholder="دخل الإسم ديالك"
+                    className="w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 outline-none transition focus:border-blue-500"
+                  />
+                </div>
+
+                <div>
+                  <label className="mb-2 block text-sm font-bold text-slate-700">العنوان</label>
+                  <input
+                    name="address"
+                    type="text"
+                    required
+                    placeholder="دخل العنوان ديالك"
+                    className="w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 outline-none transition focus:border-blue-500"
+                  />
+                </div>
+
+                <div>
+                  <label className="mb-2 block text-sm font-bold text-slate-700">رقم الهاتف</label>
+                  <input
+                    name="phone"
+                    type="tel"
+                    required
+                    placeholder="دخل رقم الهاتف ديالك"
+                    className="w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 outline-none transition focus:border-blue-500"
+                  />
+                </div>
+
+                <button
+                  type="submit"
+                  className="w-full rounded-2xl bg-slate-900 px-5 py-4 text-sm font-bold text-white transition hover:bg-slate-800"
+                >
+                  إرسال الطلب عبر واتساب
+                </button>
+              </form>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer id="footer" className="border-t border-slate-200 bg-white">
+        <div className="mx-auto grid max-w-7xl gap-6 px-4 py-10 lg:grid-cols-3 lg:px-8">
+          <div>
+            <h4 className="mb-2 text-xl font-black">{store.name}</h4>
+            <p className="leading-7 text-slate-600">{store.tagline}</p>
+          </div>
+
+          <div>
+            <h5 className="mb-3 font-black">معلومات التواصل</h5>
+            <div className="space-y-2 text-slate-600">
+              <p>واتساب: {store.phoneDisplay}</p>
+              <p>الطلبات كتوصل مباشرة عبر واتساب</p>
+              <p>التوصيل مجاني لجميع المدن</p>
+              <p>الدفع عند الاستلام</p>
+            </div>
+          </div>
+
+          <div>
+            <h5 className="mb-3 font-black">مواقع التواصل الاجتماعي</h5>
+            <div className="flex flex-wrap gap-3">
+              {store.socialLinks.map((social) => (
+                <a
+                  key={social.name}
+                  href={social.url}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="rounded-2xl bg-slate-100 px-4 py-2 text-sm font-bold text-slate-800 transition hover:bg-slate-200"
+                >
+                  {social.name}
+                </a>
+              ))}
+            </div>
+          </div>
+        </div>
+      </footer>
+
+      <a
+        href={`https://wa.me/${store.whatsappNumber}`}
+        target="_blank"
+        rel="noreferrer"
+        className="fixed bottom-5 left-5 z-50 inline-flex items-center gap-2 rounded-full bg-green-500 px-5 py-3 text-sm font-bold text-white shadow-2xl shadow-green-300 transition hover:scale-105"
+      >
+        واتساب
+      </a>
+    </div>
+  );
+}
